@@ -1,0 +1,5 @@
+{
+  "name": "StudyFlow AI",
+  "description": "An advanced AI-powered study platform with focus timers, collaborative competitions, calm ambient music, and personalized study assistance.",
+  "requestFramePermissions": ["microphone"]
+}
